@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.hakem_model/
+.stt_model/
+dis_arama_durum.json
+*.tmp
+.env
+.env.*
+*.zip
+*.tar.gz
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "Ornek Kullanici-+905001112233": {
+    "isim": "Ornek Kullanici",
+    "numara": "+905001112233",
+    "ton": "Samimi ve arkadasca konus",
+    "notlar": [
+      "Yazilim gelistirici"
+    ]
+  },
+  "Ahmet Bey-+905004445566": {
+    "isim": "Ahmet Bey",
+    "numara": "+905004445566",
+    "ton": "Resmi ve kibar konus",
+    "notlar": []
+  }
+}

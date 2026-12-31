@@ -1,0 +1,14 @@
+{
+  "+905001112233": {
+    "isim": "Ornek Kullanici",
+    "ton": "Samimi ve arkadasca konus",
+    "notlar": [
+      "Yazilim gelistirici"
+    ]
+  },
+  "+905004445566": {
+    "isim": "Ahmet Bey",
+    "ton": "Resmi ve kibar konus",
+    "notlar": []
+  }
+}
