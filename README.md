@@ -1,3 +1,4 @@
+Ardas,-,-
 # YANKI — Türkçe Gerçek Zamanlı Yapay Zeka Telefon Asistanı
 
 **YANKI**, Twilio telefon altyapısı ile Google Gemini modellerini birleştiren, kişiye özel kalıcı hafızalı, düşük gecikmeli, lokal anlam hakemi destekli ve güvenlik/fatura korumalı Türkçe sesli telefon asistanı projesidir.
