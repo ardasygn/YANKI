@@ -115,3 +115,9 @@ python -m unittest -v test_anlam_hakemi.py
 ```
 
 Detaylı `bot-live` yapılandırma seçenekleri için [bot-live/README.md](bot-live/README.md) dosyasına bakın.
+
+---
+
+## Katkıda Bulunanlar
+
+- Halil Efe Şahan ([@HalilEfeS](https://github.com/HalilEfeS))
